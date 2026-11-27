@@ -19,7 +19,7 @@ lake build
 lake env lean scripts/Audit.lean
 ```
 
-The release build checks 42 project proof modules. All 650 declarations in the public project’s audit pass. For the finite theorem, replay the equations from the pinned Equational Theories Project index with Python 3. The replay checks the dual and the finite version of row 0034 as corollaries. Nanoda independently checks the exported proof of the main theorem with only `propext`, `Classical.choice`, and `Quot.sound`. [Verification details](finite/README.md) · [Replay script](finite/verify.py)
+At revision `ab9055e`, a local build compiled all 42 project proof modules and the audit passed for all 650 project declarations. The command below checks the finite implications against the literal equations in the pinned Equational Theories Project index, including the dual law and the finite version of row 0034. Nanoda independently accepted the exported main theorem with only `propext`, `Classical.choice`, and `Quot.sound`. The GitHub Actions workflow runs the finite checks and the SAIR replay in separate jobs and saves their logs by commit. [Verified proof revision](https://github.com/singlelektron/sair-0034-countermodel/tree/ab9055ea2f313d4c1a51b7c4aac36214565e682b) · [Verification details](finite/README.md) · [Workflow](.github/workflows/verify.yml)
 
 ```sh
 python3 finite/verify.py --nanoda
@@ -38,3 +38,11 @@ Le Floch supplied the rational model, its two reduction identities, and the fini
 **Correction to the first release.** YanbiaoLab archived a Lean certificate for Le Floch’s nontrivial rational E13102 model on September 11, 2026. On September 15 it also proved that E12294 forces every two elements of any magma to be equal. Applying the second theorem to the first model rules out E12294 there. Together these results already settle SAIR row 0034 in the negative. [September 11 E13102 certificate](https://github.com/YanbiaoLab/Order5-Austin-Law-Proofs/blob/efb6a8a61a1047acc41f1b6ce971e0e78ab6e171/proofs/Equation13102/InfiniteModel.lean#L63-L72) · [September 15 E12294 theorem](https://github.com/YanbiaoLab/Order5-Austin-Law-Proofs/blob/97b01ff46084d6b8960e017d1ddbb74e5f54d312/proofs/Equation12294/AllModelsTrivial.lean#L258-L266)
 
 This repository supplies the explicit witness $(0,0,1)$ and a local replay for the exact SAIR row. Its additional result is the all-orders finite theorem. The November 27 check of the published SAIR research leaderboard found no accepted entry on row 0034. To reproduce that competition statistic, run `python3 scripts/check_leaderboard.py` with curl installed. [September finite-status record](https://github.com/YanbiaoLab/Order5-Austin-Law-Proofs/blob/1db9879b46f480e618e98338bb5e307fe4f254e0/proofs/Equation13102/README.md#L5-L14) · [Final research leaderboard](https://competition.sair.foundation/competitions/mathematics-distillation-challenge-equational-theories-stage2/leaderboard?leaderboardSource=research)
+
+**AI assistance.** AI tools assisted with proof development, Lean formalization, documentation, and internal review. Lean and Nanoda checked the formal finite-model result. The mathematical sources for the loop construction and the group-theoretic arguments are credited at the steps that use them. [Mathematical proof](finite/PROOF.md) · [Source record](finite/sources.md)
+
+## Citation and reuse
+
+To cite the proof artifact, use *Finite and infinite models of E13102* and the Git commit you checked. When citing the conjecture, the rational model, or the earlier Lean certificates, cite the original records linked above. [Software citation metadata](CITATION.cff) · [Verified proof sources at `ab9055e`](https://github.com/singlelektron/sair-0034-countermodel/tree/ab9055ea2f313d4c1a51b7c4aac36214565e682b)
+
+The repository’s original code and documentation are available under the MIT License. The Lean and Mathlib dependencies, upstream datasets, judge software, and referenced publications retain their own terms and attribution. [License](LICENSE)

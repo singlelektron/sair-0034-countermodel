@@ -17,7 +17,14 @@ $$
 (xy)B(x)=y,\qquad \theta(x):=xx=B^{-2}(x),\qquad P_{\theta(x)}=P_x^2 .
 $$
 
-These assertions follow from the original equation by the finite loop construction. In particular $\theta$ is an automorphism. [Lean proof of the loop construction](../MathMiner/Problems/SAIR0034Finite.lean)
+Here is the automorphism calculation in Le Floch’s finite-model reduction. Write $L_x(y)=p(x,y)$ for the original left translations. They are bijections, and $p(v,p(u,v))=B(u)$ for every $u,v$, with $B$ a permutation. Set $t=p(x,y)$. Three applications of the identity give
+
+$$
+p(y,t)=B(x),\qquad p(t,B(x))=B(y),\qquad
+p(B(x),B(y))=B(t)=B(p(x,y)).
+$$
+
+Thus $B L_x=L_{B(x)} B$. Taking the inverse translations gives $B L_x^{-1}=L_{B(x)}^{-1} B$. Since the loop product is $xy=L_x^{-1}(y)$, this says $B(xy)=B(x)B(y)$. In particular $\theta=B^{-2}$ also preserves the loop product. The left-division construction gives the crossed-inverse and square identities displayed above. [Le Floch’s observations](https://leanprover-community.github.io/archive/stream/458659-Equational/topic/Some.20results.20from.20order.205.html#554572972) · [Derivation of the loop identities](../PROOF.md#left-division-in-a-finite-model) · [Lean proof](../MathMiner/Problems/SAIR0034Finite.lean#L56-L85)
 
 On $M\times M$ define the following permutations. Products of permutations act from right to left.
 

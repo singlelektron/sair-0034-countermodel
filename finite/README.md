@@ -32,7 +32,7 @@ Run the following command from the repository root with Git, elan and Python 3 a
 python3 finite/verify.py --nanoda
 ```
 
-The public build recompiled all 42 project proof modules from source. The ETP antecedent and the SAIR row have the same expression tree. Lean accepted the literal finite implications, and Nanoda accepted the exported main theorem using the three permitted axioms. [Source comparison and scope](sources.md)
+At revision `ab9055e`, a local build recompiled all 42 project proof modules from source. The ETP antecedent and the SAIR row have the same expression tree. Lean accepted the literal finite implications, and Nanoda accepted the exported main theorem using the three permitted axioms. [Verified revision](https://github.com/singlelektron/sair-0034-countermodel/tree/ab9055ea2f313d4c1a51b7c4aac36214565e682b) · [Source comparison and scope](sources.md)
 
 ## Independent approaches
 
@@ -43,4 +43,4 @@ The public build recompiled all 42 project proof modules from source. The ETP an
 | Automated equational reasoning | Twenty reproducible certificates exclude specific row periods. Lean checks the resulting 527-element lower bound from E13102 alone. Saturation at period 8191 stopped without a contradiction. [Search, replay and limits](atp/README.md) |
 | Finite constructions | Lean excludes finite images of Le Floch's rational submagmas with more than one element, all candidates with affine rows over one abelian group, and isotopes of arbitrary groups. A direct search also refutes 564 two-chart tables over prime fields. [Chart argument and experiment](constructions.md) · [Group isotopes](../MathMiner/Problems/SAIR0034GroupImages.lean) |
 
-Independent agents checked the original permutation relations, the finite matrix relators, the odd-composite case, and the earlier bounded experiments. For the unconditional proof, the review also compared the signed-prime argument with Mennicke’s original paper and rechecked the literal E13102-to-E2 implication. These are internal mathematical and software checks. [Formal proof and sources](PROOF.md#the-kernel-checked-proof)
+AI agents assisted with internal checks of the original permutation relations, the finite matrix relators, the odd-composite case, and the earlier bounded experiments. For the unconditional proof, the internal review also compared the signed-prime argument with Mennicke’s original paper and rechecked the literal E13102-to-E2 implication. [Formal proof and sources](PROOF.md#the-kernel-checked-proof) · [Attribution and AI assistance](../README.md#provenance)

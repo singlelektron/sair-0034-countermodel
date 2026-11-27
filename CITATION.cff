@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Finite and infinite models of E13102"
+type: software
+authors:
+  - name: "sair-0034-countermodel contributors"
+message: >-
+  Cite this software with the Git commit you used. Cite Bruno Le Floch for the
+  rational model and finite-model conjecture, and the YanbiaoLab archive for
+  the earlier E13102 and E12294 Lean results. The README links the original sources.
+repository-code: "https://github.com/singlelektron/sair-0034-countermodel"
+license: MIT
