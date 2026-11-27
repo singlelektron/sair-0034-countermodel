@@ -4,7 +4,6 @@ public import Mathlib.GroupTheory.PGroup
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 import Mathlib.FieldTheory.Finite.GaloisField
 import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup.Card
-import Mathlib.Tactic
 
 /-!
 # Cross-characteristic odd subgroups of SL₂ over a residue ring

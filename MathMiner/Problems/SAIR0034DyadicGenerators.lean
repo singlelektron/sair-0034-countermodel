@@ -5,7 +5,6 @@ public import MathMiner.Problems.SAIR0034IntegerModular
 public import MathMiner.Problems.SAIR0034DyadicUnit
 public import MathMiner.Problems.SAIR0034MennickeRows
 public import MathMiner.Problems.SAIR0034CongruenceProof
-import Mathlib.Tactic
 
 public section
 

@@ -3,7 +3,7 @@ module
 public import MathMiner.Problems.SAIR0034DyadicTree
 public import Mathlib.RingTheory.Localization.Away.Basic
 import Mathlib.RingTheory.Coprime.Lemmas
-import Mathlib.Tactic
+import Mathlib.Tactic.LinearCombination
 
 public section
 

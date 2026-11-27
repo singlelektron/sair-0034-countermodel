@@ -2,7 +2,7 @@ module
 
 public import Mathlib.LinearAlgebra.Matrix.SpecialLinearGroup
 public import Mathlib.Data.ZMod.Basic
-import Mathlib.Tactic
+import Mathlib.Tactic.LinearCombination
 
 /-!
 # Noncancellation for reduced words in the dyadic modular group
