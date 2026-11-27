@@ -21,3 +21,4 @@ run_cmd do
 #print axioms MathMiner.SAIR0034.solution
 #print axioms MathMiner.SAIR0034.finiteModel_loop
 #print axioms MathMiner.SAIR0034.finiteModel_missing_inverse
+#print axioms MathMiner.SAIR0034.finiteModel_subsingleton

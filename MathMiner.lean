@@ -2,3 +2,13 @@ module
 
 public import MathMiner.Problems.SAIR0034
 public import MathMiner.Problems.SAIR0034Finite
+public import MathMiner.Problems.SAIR0034ArithmeticTriviality
+public import MathMiner.Problems.SAIR0034Balanced
+public import MathMiner.Problems.SAIR0034Characterization
+public import MathMiner.Problems.SAIR0034FiniteTriviality
+public import MathMiner.Problems.SAIR0034GroupImages
+public import MathMiner.Problems.SAIR0034Noncommuting
+public import MathMiner.Problems.SAIR0034PeriodCertificates
+public import MathMiner.Problems.SAIR0034Translations
+public import MathMiner.Problems.SAIR0034TripleOrbits
+public import MathMiner.Problems.SAIR0034Unconditional

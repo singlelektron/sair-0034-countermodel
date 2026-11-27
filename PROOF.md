@@ -1,5 +1,7 @@
 # Proof of the refutation
 
+YanbiaoLab’s September 2026 theorems already imply the refutation. The calculation below gives an explicit failing triple for the SAIR equation. [September 11 E13102 certificate](https://github.com/YanbiaoLab/Order5-Austin-Law-Proofs/blob/efb6a8a61a1047acc41f1b6ce971e0e78ab6e171/proofs/Equation13102/InfiniteModel.lean#L63-L72) · [September 15 E12294 theorem](https://github.com/YanbiaoLab/Order5-Austin-Law-Proofs/blob/97b01ff46084d6b8960e017d1ddbb74e5f54d312/proofs/Equation12294/AllModelsTrivial.lean#L258-L266)
+
 On the rational numbers use Bruno Le Floch’s operation
 
 $$
@@ -39,4 +41,4 @@ Put $t=x\circ y$. From $t\diamond(x\diamond t)=B(x)$ we get $t\diamond y=B(x)$, 
 For right alternativity, the same identity $(u\circ v)\circ B(u)=v$ with $u=B^{-1}(x)$ and $v=u\diamond y$ gives $y\circ x=L_{B^{-1}(x)}(y)$. Applying this twice yields
 $(y\circ x)\circ x=L_{D(B^{-1}(x))}(y)=y\circ D(x)=y\circ(x\circ x)$.
 
-Finally, suppose $x\circ y=y\circ x=e$. The identity $(x\circ y)\circ B(x)=y$ and its swapped version give $B(x)=y$ and $B(y)=x$. Hence $D(x)=x$ and $x\circ x=D(x)=x=x\circ e$. Left cancellation forces $x=e$. Every nonidentity element therefore lacks a two-sided inverse. A nontrivial finite model of E13102 would therefore refute the assertion that every element of every finite left- and right-alternative loop has a two-sided inverse. [Smith’s manuscript, §4.2](https://rangevoting.org/WarrenSmithPages/homepage/ipalt.pdf#page=9) · [Ormes and Vojtěchovský, Problem 5.1](https://cs.du.edu/~petr/data/papers/powers_and_alternative_laws.pdf#page=11)
+Finally, suppose $x\circ y=y\circ x=e$. The identity $(x\circ y)\circ B(x)=y$ and its swapped version give $B(x)=y$ and $B(y)=x$. Hence $D(x)=x$ and $x\circ x=D(x)=x=x\circ e$. Left cancellation forces $x=e$. Every nonidentity element therefore lacks a two-sided inverse. The all-orders proof uses the additional identity $x\circ x=B^{-2}(x)$ to exclude every such nontrivial finite model. The general inverse question for alternative loops remains open. [Finite triviality of E13102](finite/PROOF.md) · [Smith’s manuscript, §4.2](https://rangevoting.org/WarrenSmithPages/homepage/ipalt.pdf#page=9) · [Ormes and Vojtěchovský, Problem 5.1](https://cs.du.edu/~petr/data/papers/powers_and_alternative_laws.pdf#page=11)
