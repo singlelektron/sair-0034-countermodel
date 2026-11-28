@@ -28,4 +28,12 @@ theorem finiteModel_subsingleton {M : Type u} [Finite M] (p : M → M → M)
     (fun m hm _ cop φ level ↦ dyadic_reduction_central m hm cop φ level) q law'
   exact ⟨fun x y ↦ f.injective (result.allEq (f x) (f y))⟩
 
+/-- Every finite magma satisfying E33273 satisfies E2, by reversing the operation.
+The explicit dual corollary follows the AI-assisted independent audit by
+raunak2007 in https://github.com/teorth/equational_theories/issues/1533#issuecomment-7243891295.
+This adaptation is AI-generated. -/
+theorem finiteModel_dual_subsingleton {M : Type u} [Finite M] (p : M → M → M)
+    (law : ∀ x y z, x = p (p y (p (p (p z x) x) z)) y) : Subsingleton M :=
+  finiteModel_subsingleton (fun u v => p v u) law
+
 end MathMiner.SAIR0034
